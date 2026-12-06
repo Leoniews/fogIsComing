@@ -11,6 +11,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nebel Nebelschlussleuchte',de,Adaptation,#689F38,#269900,1,0.0015624204011245
 'Nebel Wasserdampf',de,Causes,#1E88E5,#004d80,1,0.0014792904995526
 'Nebel Verkehrsunfall',de,Impacts,#FBC02D,#ffaa00,1,0.0012783948890607
-'Nebel Auffahrunfall',de,Impacts,#FBC02D,#ffaa00,1,0.001160718904909665
+'Nebel Auffahrunfall',de,Impacts,#FBC02D,#ffaa00,1,0.0011607189049096
+'Nebel Kondensation',de,Causes,#1E88E5,#80DEEA,1,0.00015436963001089362
 'Nebeltage',de,Hazard,#A03232,#ff4d4d,1,1.893774341351318e-05
-'Nebel Kondensation',de,Causes,#1E88E5,#80DEEA,1,5.123094130463084e-06
