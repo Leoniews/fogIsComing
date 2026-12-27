@@ -12,5 +12,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nebel Wasserdampf',de,Causes,#1E88E5,#004d80,1,0.0014792904995526
 'Nebel Auffahrunfall',de,Impacts,#FBC02D,#ffaa00,1,0.0011607189049096
 'Nebel Verkehrsunfall',de,Impacts,#FBC02D,#ffaa00,1,0.0010866356557015
-'Nebel Kondensation',de,Causes,#1E88E5,#80DEEA,1,0.0008666294240302951
-'Nebeltage',de,Hazard,#A03232,#ff4d4d,1,0.0004800401301786
+'Nebel Kondensation',de,Causes,#1E88E5,#80DEEA,1,0.0008666294240302
+'Nebeltage',de,Hazard,#A03232,#ff4d4d,1,0.00040803411065180997
