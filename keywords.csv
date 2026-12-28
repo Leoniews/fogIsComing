@@ -1,7 +1,7 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nebel Wetter',de,Hazard,#A03232,#ff4d4d,3,0.0279712618079012
 'Nebel Vorhersage',de,Mitigation,#689F38,#33cc00,1,0.0104670426393363
-'Nebel Schaden',de,Impacts,#FBC02D,#ffaa00,1,0.0065054195554204
+'Nebel Schaden',de,Impacts,#FBC02D,#ffaa00,1,0.00597968162210734
 'Nebel Verletzte',de,Impacts,#FBC02D,#e69900,1,0.0053267085557139
 'Nebel Tote',de,Impacts,#FBC02D,#b37700,1,0.0044710146112441
 'Nebel Klimawandel',de,Causes,#1E88E5,#4FC3F7,1,0.0042709864327562
@@ -13,4 +13,4 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nebel Auffahrunfall',de,Impacts,#FBC02D,#ffaa00,1,0.0011607189049096
 'Nebel Verkehrsunfall',de,Impacts,#FBC02D,#ffaa00,1,0.0010866356557015
 'Nebel Kondensation',de,Causes,#1E88E5,#80DEEA,1,0.0008666294240302
-'Nebeltage',de,Hazard,#A03232,#ff4d4d,1,0.00040803411065180997
+'Nebeltage',de,Hazard,#A03232,#ff4d4d,1,0.0004080341106518
